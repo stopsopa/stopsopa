@@ -5,6 +5,8 @@ _My Name is Szymon Dzialowski, I live in UK and having some fun coding._
 - 🛠️ **[envprocessor](https://github.com/stopsopa/envprocessor)** - _Frontend env var injector - selective, framework agnostic_
 - ⚡ **[xx](https://github.com/stopsopa/xx)** - _One menu for all your project's shell commands - Rust binary + shell wrapper, configured in real TS/JS, can `source` commands into your current shell_
 - 🔐 **[securenv](https://github.com/stopsopa/securenv)** - _Rust CLI tool for selectively encrypting and decrypting `.env` values using AES-256-GCM_
+- 🔏 **[encrypt](https://github.com/stopsopa/encrypt)** - _`ssenc` - password / ssh-agent encryption of files into diff-friendly ASCII text made for git (one changed line = one changed encrypted line), with interoperable Rust, TypeScript and Bash implementations_
+- 🗄️ **[gits](https://github.com/stopsopa/gits)** - _Rust CLI that keeps files which don't belong in a project's repo (`.env`, local configs, dotfiles) in one private git storage repository, optionally encrypted with your ssh-agent key_
 - 💉 **[tsdi-lite](https://github.com/stopsopa/tsdi-lite)** - _Litest possible dependency injection in TS_
 - 🏁 **[Rubiksrace](https://github.com/stopsopa/rubiksrace)** - _Simple game written in two evenings_
 - 🔽 **[select-component](https://github.com/stopsopa/select-component)** - _Lightweight JS/TS dropdown component usable as a plain class on a div, with Web Component wrapper and React adapter_
@@ -24,6 +26,7 @@ _My Name is Szymon Dzialowski, I live in UK and having some fun coding._
 - 🧙‍♂️ **[log-wizzard](https://github.com/stopsopa/log-wizzard)** - _Configurable CLI tool that auto-prettifies any JSON found anywhere in server logs, regardless of format (DEV helper tool)_
 - 🔊 **[sounds](https://github.com/stopsopa/sounds)** - _Some quick to borrow samples of sounds_
 - 🔎 **[gitignore_to_find](https://github.com/stopsopa/gitignore_to_find)** - _Utility that converts .gitignore patterns into `find` command exclusions_
+
 
 #### Home Ed projects:
 
