@@ -8,6 +8,7 @@ _My Name is Szymon Dzialowski, I live in UK and having some fun coding._
 - 🔏 **[encrypt](https://github.com/stopsopa/encrypt)** - _`ssenc` - password / ssh-agent encryption of files into diff-friendly ASCII text made for git (one changed line = one changed encrypted line), with interoperable Rust, TypeScript and Bash implementations_
 - 🗄️ **[gits](https://github.com/stopsopa/gits)** - _Rust CLI that keeps files which don't belong in a project's repo (`.env`, local configs, dotfiles) in one private git storage repository, optionally encrypted with your ssh-agent key_
 - 💉 **[tsdi-lite](https://github.com/stopsopa/tsdi-lite)** - _Litest possible dependency injection in TS_
+- 🎨 **[gcp-css](https://github.com/stopsopa/gcp-css)** - _Lightweight CSS toolkit for to mimic GCP style_
 - 🏁 **[Rubiksrace](https://github.com/stopsopa/rubiksrace)** - _Simple game written in two evenings_
 - 🔽 **[select-component](https://github.com/stopsopa/select-component)** - _Lightweight JS/TS dropdown component usable as a plain class on a div, with Web Component wrapper and React adapter_
 - 📝 **[ace-editor-webcomponent](https://github.com/stopsopa/ace-editor-webcomponent)** - _WebComponent Ace Editor wrapper for quick syntax highlighting_
@@ -57,3 +58,12 @@ _My Name is Szymon Dzialowski, I live in UK and having some fun coding._
 
 - **Languages** - Fluent English and Polish
 - **In free time** - Spending time with children. Soldering and microcontrollers. Woodworking & Fixing stuff.
+
+<!-- prompt
+
+I have readme.md on my main github page ...
+
+
+... I need new line for repository
+
+-->
