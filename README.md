@@ -7,7 +7,7 @@ _My Name is Szymon Dzialowski, I live in UK and having some fun coding._
 - 🔐 **[securenv](https://github.com/stopsopa/securenv)** - _Rust CLI tool for selectively encrypting and decrypting `.env` values using AES-256-GCM_
 - 🔏 **[encrypt](https://github.com/stopsopa/encrypt)** - _`ssenc` - password / ssh-agent encryption of files into diff-friendly ASCII text made for git (one changed line = one changed encrypted line), with interoperable Rust, TypeScript and Bash implementations_
 - 🗄️ **[gits](https://github.com/stopsopa/gits)** - _Rust CLI that keeps files which don't belong in a project's repo (`.env`, local configs, dotfiles) in one private git storage repository, optionally encrypted with your ssh-agent key_
-- 🗃️ **[gitz](https://github.com/stopsopa/gitz)** - _Git repository management tool for managing multiple repositories from a single interface_
+- 🔒 **[gitz](https://github.com/stopsopa/gitz)** - _Rust CLI that keeps selected files of a repo (`.env`, tokens, certificates) plain in the working directory but encrypted in git (`.git` and the remote), keyed by your ssh-agent - after one-time setup it's just plain `git add` / `commit` / `push` / `pull`_
 - 💉 **[tsdi-lite](https://github.com/stopsopa/tsdi-lite)** - _Litest possible dependency injection in TS_
 - 🎨 **[gcp-css](https://github.com/stopsopa/gcp-css)** - _Lightweight CSS toolkit for to mimic GCP style_
 - 🏁 **[Rubiksrace](https://github.com/stopsopa/rubiksrace)** - _Simple game written in two evenings_
