@@ -41,9 +41,10 @@ _My Name is Szymon Dzialowski, I live in UK and having some fun coding._
 
 #### AI slop:
 
-- 🔀 **[ollama-swap](https://github.com/stopsopa/ollama-swap)** - _Lightweight proxy for switching and managing multiple Ollama models/configurations without friction_
+- 🧠 **[skills](https://github.com/stopsopa/skills)** - _Collection of reusable AI agent skills, instructions and workflows for extending coding agents with specialized capabilities_
 - ➗ **[dividing](https://github.com/stopsopa/dividing)** - _Maybe skill issue - proove me wrong and do it better ;P_
 - 〰️ **[bezier](https://github.com/stopsopa/bezier)** - _Simple bezier lines editor - in 5 rendering techniques_
+- 🔀 **[ollama-swap](https://github.com/stopsopa/ollama-swap)** - _Lightweight proxy for switching and managing multiple Ollama models/configurations without friction_
 
 #### Experiments
 - 🧪 **[template-engines-benchmark](https://github.com/stopsopa/template-engines-benchmark)** - _Benchmark suite comparing performance of various JavaScript template engines_
