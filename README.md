@@ -9,6 +9,7 @@ _My Name is Szymon Dzialowski, I live in UK and having some fun coding._
 - 🗄️ **[gits](https://github.com/stopsopa/gits)** - _Rust CLI that keeps files which don't belong in a project's repo (`.env`, local configs, dotfiles) in one private git storage repository, optionally encrypted with your ssh-agent key_
 - 🔒 **[gitz](https://github.com/stopsopa/gitz)** - _Rust CLI that keeps selected files of a repo (`.env`, tokens, certificates) plain in the working directory but encrypted in git (`.git` and the remote), keyed by your ssh-agent - after one-time setup it's just plain `git add` / `commit` / `push` / `pull`_
 - 🔑 **[cliauth](https://github.com/stopsopa/cliauth)** - _CLI authentication helper for managing credentials and authentication flows_
+- 💬 **[popover](https://github.com/stopsopa/popover)** - _Agent skill + live demos for tooltips, menus, toasts and modals with the native Popover API and CSS anchor positioning - no positioning library, plain HTML/JS and React flavours ([demo](https://stopsopa.github.io/popover/))_
 - 🔗 **[queryParams](https://github.com/stopsopa/queryParams)** - _Lightweight utility for parsing, reading, and manipulating URL query parameters_
 - 💉 **[tsdi-lite](https://github.com/stopsopa/tsdi-lite)** - _Litest possible dependency injection in TS_
 - 🎨 **[gcp-css](https://github.com/stopsopa/gcp-css)** - _Lightweight CSS toolkit for to mimic GCP style_
@@ -40,7 +41,6 @@ _My Name is Szymon Dzialowski, I live in UK and having some fun coding._
 
 #### AI slop:
 
-- 💡 **[skill-popover-api](https://github.com/stopsopa/skill-popover-api)** - _Skill helping to work with native popover api_
 - 🔀 **[ollama-swap](https://github.com/stopsopa/ollama-swap)** - _Lightweight proxy for switching and managing multiple Ollama models/configurations without friction_
 - ➗ **[dividing](https://github.com/stopsopa/dividing)** - _Maybe skill issue - proove me wrong and do it better ;P_
 - 〰️ **[bezier](https://github.com/stopsopa/bezier)** - _Simple bezier lines editor - in 5 rendering techniques_
