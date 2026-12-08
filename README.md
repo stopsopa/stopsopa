@@ -8,13 +8,13 @@ _My Name is Szymon Dzialowski, I live in UK and having some fun coding._
 - 🔏 **[encrypt](https://github.com/stopsopa/encrypt)** - _`ssenc` - password / ssh-agent encryption of files into diff-friendly ASCII text made for git (one changed line = one changed encrypted line), with interoperable Rust, TypeScript and Bash implementations_
 - 🗄️ **[gits](https://github.com/stopsopa/gits)** - _Rust CLI that keeps files which don't belong in a project's repo (`.env`, local configs, dotfiles) in one private git storage repository, optionally encrypted with your ssh-agent key_
 - 🔒 **[gitz](https://github.com/stopsopa/gitz)** - _Rust CLI that keeps selected files of a repo (`.env`, tokens, certificates) plain in the working directory but encrypted in git (`.git` and the remote), keyed by your ssh-agent - after one-time setup it's just plain `git add` / `commit` / `push` / `pull`_
-- 🔑 **[cliauth](https://github.com/stopsopa/cliauth)** - _CLI authentication helper for managing credentials and authentication flows_
+- 🔑 **[cliauth](https://github.com/stopsopa/cliauth)** - _CLI authentication helper for managing credentials and authentication flows ([demo](https://stopsopa.github.io/cliauth/auth.html))_
 - 💬 **[popover](https://github.com/stopsopa/popover)** - _Agent skill + live demos for tooltips, menus, toasts and modals with the native Popover API and CSS anchor positioning - no positioning library, plain HTML/JS and React flavours ([demo](https://stopsopa.github.io/popover/))_
 - 📋 **[link-popup](https://github.com/stopsopa/link-popup)** - _Agent skill + `<link-popup>` web component: click any plain-text http(s) url (paragraph, `<pre>`, code editor, shadow DOM) to get a "Copy | Open link" popup - one dependency-free ES module, native ESM or bundlers ([demo](https://stopsopa.github.io/link-popup/))_
 - 🔗 **[queryParams](https://github.com/stopsopa/queryParams)** - _Lightweight utility for parsing, reading, and manipulating URL query parameters ([demo](https://stopsopa.github.io/queryParams/))_
 - 💉 **[tsdi-lite](https://github.com/stopsopa/tsdi-lite)** - _Litest possible dependency injection in TS_
-- 🎨 **[gcp-css](https://github.com/stopsopa/gcp-css)** - _Lightweight CSS toolkit for to mimic GCP style_
-- 🏁 **[Rubiksrace](https://github.com/stopsopa/rubiksrace)** - _Simple game written in two evenings_
+- 🎨 **[gcp-css](https://github.com/stopsopa/gcp-css)** - _Lightweight CSS toolkit to mimic GCP style ([demo](https://stopsopa.github.io/gcp-css/))_
+- 🏁 **[Rubiksrace](https://github.com/stopsopa/rubiksrace)** - _Simple game written in two evenings ([the game](https://stopsopa.github.io/rubiksrace/src/game.html))_
 - 🔽 **[select-component](https://github.com/stopsopa/select-component)** - _Lightweight JS/TS dropdown component usable as a plain class on a div, with Web Component wrapper and React adapter_
 - 📝 **[ace-editor-webcomponent](https://github.com/stopsopa/ace-editor-webcomponent)** - _WebComponent Ace Editor wrapper for quick syntax highlighting_
 - 🆚 **[monaco-editor-webcomponent](https://github.com/stopsopa/monaco-editor-webcomponent)** - _Monaco Editor diff viewer as a plain JS/TS class, with Web Component and React wrappers_
