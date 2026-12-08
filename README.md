@@ -18,7 +18,7 @@ _My Name is Szymon Dzialowski, I live in UK and having some fun coding._
 - 🔽 **[select-component](https://github.com/stopsopa/select-component)** - _Lightweight JS/TS dropdown component usable as a plain class on a div, with Web Component wrapper and React adapter_
 - 📝 **[ace-editor-webcomponent](https://github.com/stopsopa/ace-editor-webcomponent)** - _WebComponent Ace Editor wrapper for quick syntax highlighting_
 - 🆚 **[monaco-editor-webcomponent](https://github.com/stopsopa/monaco-editor-webcomponent)** - _Monaco Editor diff viewer as a plain JS/TS class, with Web Component and React wrappers_
-- 🔳 **[qrcode](https://github.com/stopsopa/qrcode)** - Lightweight in-browser QR code generator with instant shareable preview and download
+- 🔳 **[qrcode](https://github.com/stopsopa/qrcode)** - _Lightweight in-browser QR code generator with instant shareable preview and download ([generator](https://stopsopa.github.io/qrcode/))_
 - 🎥 **[WebMCompressor](https://github.com/stopsopa/WebMCompressor)** - _High-efficiency batch video compressor using professional two-pass VP9 ffmpeg encoding_
 - 🔄 **[LaymanSync](https://github.com/stopsopa/LaymanSync)** - _Electron UI wrapper for rclone (popular cli cross-platform rsync alternative)_
 - 🧩 **[chrome-tabs-manager](https://github.com/stopsopa/chrome-tabs-manager)** - _My own chrome tabs manager - chromium plugin_
