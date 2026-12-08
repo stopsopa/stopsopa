@@ -10,6 +10,7 @@ _My Name is Szymon Dzialowski, I live in UK and having some fun coding._
 - 🔒 **[gitz](https://github.com/stopsopa/gitz)** - _Rust CLI that keeps selected files of a repo (`.env`, tokens, certificates) plain in the working directory but encrypted in git (`.git` and the remote), keyed by your ssh-agent - after one-time setup it's just plain `git add` / `commit` / `push` / `pull`_
 - 🔑 **[cliauth](https://github.com/stopsopa/cliauth)** - _CLI authentication helper for managing credentials and authentication flows_
 - 💬 **[popover](https://github.com/stopsopa/popover)** - _Agent skill + live demos for tooltips, menus, toasts and modals with the native Popover API and CSS anchor positioning - no positioning library, plain HTML/JS and React flavours ([demo](https://stopsopa.github.io/popover/))_
+- 📋 **[link-popup](https://github.com/stopsopa/link-popup)** - _Agent skill + `<link-popup>` web component: click any plain-text http(s) url (paragraph, `<pre>`, code editor, shadow DOM) to get a "Copy | Open link" popup - one dependency-free ES module, native ESM or bundlers ([demo](https://stopsopa.github.io/link-popup/))_
 - 🔗 **[queryParams](https://github.com/stopsopa/queryParams)** - _Lightweight utility for parsing, reading, and manipulating URL query parameters_
 - 💉 **[tsdi-lite](https://github.com/stopsopa/tsdi-lite)** - _Litest possible dependency injection in TS_
 - 🎨 **[gcp-css](https://github.com/stopsopa/gcp-css)** - _Lightweight CSS toolkit for to mimic GCP style_
