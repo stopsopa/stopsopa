@@ -15,7 +15,7 @@ _My Name is Szymon Dzialowski, I live in UK and having some fun coding._
 - 💉 **[tsdi-lite](https://github.com/stopsopa/tsdi-lite)** - _Litest possible dependency injection in TS_
 - 🎨 **[gcp-css](https://github.com/stopsopa/gcp-css)** - _Lightweight CSS toolkit to mimic GCP style ([demo](https://stopsopa.github.io/gcp-css/))_
 - 🏁 **[Rubiksrace](https://github.com/stopsopa/rubiksrace)** - _Simple game written in two evenings ([the game](https://stopsopa.github.io/rubiksrace/src/game.html))_
-- 🔽 **[select-component](https://github.com/stopsopa/select-component)** - _Lightweight JS/TS dropdown component usable as a plain class on a div, with Web Component wrapper and React adapter_
+- 🔽 **[select-component](https://github.com/stopsopa/select-component)** - _Lightweight JS/TS dropdown component usable as a plain class on a div, with Web Component wrapper and React adapter [demo](https://stopsopa.github.io/select-component/)_
 - 📝 **[ace-editor-webcomponent](https://github.com/stopsopa/ace-editor-webcomponent)** - _WebComponent Ace Editor wrapper for quick syntax highlighting_
 - 🆚 **[monaco-editor-webcomponent](https://github.com/stopsopa/monaco-editor-webcomponent)** - _Monaco Editor diff viewer as a plain JS/TS class, with Web Component and React wrappers_
 - 🔳 **[qrcode](https://github.com/stopsopa/qrcode)** - _Lightweight in-browser QR code generator with instant shareable preview and download ([generator](https://stopsopa.github.io/qrcode/))_
