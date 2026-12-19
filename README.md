@@ -2,6 +2,7 @@ _My Name is Szymon Dzialowski, I live in UK and having some fun coding._
 
 #### Some of my more interesting repos:
 
+- 🤖 **[agentsmd-studio](https://github.com/stopsopa/agentsmd-studio)** - _Mac app (Electron + Rust matcher) that turns the rules you repeat in every `AGENTS.md` / `CLAUDE.md` into one library of snippets, detects which of them are present in each project (also when reworded) and shows which projects drifted out of sync - write a rule once, keep it true in every repository_
 - 🛠️ **[envprocessor](https://github.com/stopsopa/envprocessor)** - _Frontend env var injector - selective, framework agnostic_
 - ⚡ **[xx](https://github.com/stopsopa/xx)** - _One menu for all your project's shell commands - Rust binary + shell wrapper, configured in real TS/JS, can `source` commands into your current shell_
 - 🔐 **[securenv](https://github.com/stopsopa/securenv)** - _Rust CLI tool for selectively encrypting and decrypting `.env` values using AES-256-GCM_
@@ -33,7 +34,7 @@ _My Name is Szymon Dzialowski, I live in UK and having some fun coding._
 - 🧙‍♂️ **[log-wizzard](https://github.com/stopsopa/log-wizzard)** - _Configurable CLI tool that auto-prettifies any JSON found anywhere in server logs, regardless of format (DEV helper tool)_
 - 🔊 **[sounds](https://github.com/stopsopa/sounds)** - _Some quick to borrow samples of sounds_
 - 🔎 **[gitignore_to_find](https://github.com/stopsopa/gitignore_to_find)** - _Utility that converts .gitignore patterns into `find` command exclusions_
-
+    
 
 #### Home Ed projects:
 
