@@ -2,7 +2,7 @@ _My Name is Szymon Dzialowski, I live in UK and having some fun coding._
 
 #### Some of my more interesting repos:
 
-- 🤖 **[agentsmd-studio](https://github.com/stopsopa/agentsmd-studio)** - _Mac app (Electron + Rust matcher) that turns the rules you repeat in every `AGENTS.md` / `CLAUDE.md` into one library of snippets, detects which of them are present in each project (also when reworded) and shows which projects drifted out of sync - write a rule once, keep it true in every repository_
+- 🤖 **[agentsmd-studio](https://github.com/stopsopaorg/agentsmd-studio)** - _Mac app (Electron + Rust matcher) that turns the rules you repeat in every `AGENTS.md` / `CLAUDE.md` into one library of snippets, detects which of them are present in each project (also when reworded) and shows which projects drifted out of sync - write a rule once, keep it true in every repository_
 - 🛠️ **[envprocessor](https://github.com/stopsopa/envprocessor)** - _Frontend env var injector - selective, framework agnostic_
 - ⚡ **[xx](https://github.com/stopsopa/xx)** - _One menu for all your project's shell commands - Rust binary + shell wrapper, configured in real TS/JS, can `source` commands into your current shell_
 - 🔐 **[securenv](https://github.com/stopsopa/securenv)** - _Rust CLI tool for selectively encrypting and decrypting `.env` values using AES-256-GCM_
